@@ -1,0 +1,213 @@
+.buy-card {
+
+    background:white;
+    border-radius:25px;
+    overflow:hidden;
+    border:none;
+
+}
+
+
+
+.image-container {
+
+    overflow:hidden;
+    border-radius:20px;
+
+}
+
+
+
+.buy-image {
+
+    width:100%;
+    height:420px;
+    object-fit:cover;
+    border-radius:20px;
+    transition:0.5s;
+
+}
+
+
+
+.buy-image:hover {
+
+    transform:scale(1.08);
+
+}
+
+
+
+.product-details {
+
+    padding:40px;
+
+}
+
+
+
+.stock-badge {
+
+    background:#e8f8ee;
+    color:#198754;
+    padding:8px 15px;
+    border-radius:20px;
+    font-size:14px;
+    font-weight:600;
+
+}
+
+
+
+.product-details h1 {
+
+    margin-top:20px;
+    font-size:34px;
+    font-weight:700;
+
+}
+
+
+
+.divider {
+
+    height:1px;
+    background:#ddd;
+    margin:20px 0;
+
+}
+
+
+
+.label {
+
+    color:#777;
+    font-size:15px;
+
+}
+
+
+
+.price {
+
+    color:#198754;
+    font-weight:700;
+
+}
+
+
+
+.quantity-wrapper {
+
+    display:flex;
+    align-items:center;
+    gap:25px;
+
+}
+
+
+
+.quantity-btn {
+
+    width:55px;
+    height:45px;
+    border:none;
+    color:white;
+    font-size:25px;
+    border-radius:12px;
+    transition:0.3s;
+
+}
+
+
+
+.quantity-btn:hover {
+
+    transform:scale(1.1);
+
+}
+
+
+
+.minus {
+
+    background:#dc3545;
+
+}
+
+
+
+.plus {
+
+    background:#198754;
+
+}
+
+
+
+.quantity {
+
+    font-size:24px;
+    font-weight:bold;
+
+}
+
+
+
+.total-card {
+
+    margin-top:30px;
+    background:#f8f9fa;
+    padding:20px;
+    border-radius:15px;
+
+}
+
+
+
+.total-card span {
+
+    color:#777;
+
+}
+
+
+
+.total-card h2 {
+
+    font-weight:700;
+
+}
+
+
+
+.order-button {
+
+    width:100%;
+    margin-top:25px;
+    padding:15px;
+    border:none;
+    border-radius:15px;
+
+    background:linear-gradient(
+        135deg,
+        #0066ff,
+        #0044cc
+    );
+
+    color:white;
+    font-size:18px;
+    font-weight:600;
+
+    transition:0.3s;
+
+}
+
+
+
+.order-button:hover {
+
+    transform:translateY(-3px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+
+}
